@@ -1,0 +1,24 @@
+# 依赖与虚拟环境
+__pycache__/
+*.pyc
+.venv/
+venv/
+node_modules/
+
+# 编辑器 / 系统
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# 运行时缓存与本地状态
+*.log
+_redo.md
+.cheat-hooks/
+*.tmp
+
+# 临时素材目录（正式素材不入库）
+_tmp/
+
+# 嵌套 git 元数据（如从既有仓库拷贝）
+**/.git/
