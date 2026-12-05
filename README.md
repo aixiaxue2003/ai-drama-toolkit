@@ -54,7 +54,7 @@
 本仓库为**混合协议**，各子技能以其自带 LICENSE 为准：
 
 - **MIT**：`cheat-on-content` 及其余无独立协议的自建技能，按根目录 `LICENSE`（MIT）发布。
-- **Punk 自定义协议（source-available，非标准开源）**：`punk-cover`、`punk-avatar`、`punk-ip-video-cover` 受 Punk Skill Personal Use License 约束——个人非商用免费，**商用需书面授权并付费**。详见 `01-cover/punk-ip-video-cover/` 下的 `LICENSE`、`LICENSE-PERSONAL.md`、`COMMERCIAL-LICENSE.md`。`punk-cover`、`punk-avatar` 同属母仓库 Punk Skill 协议覆盖范围。
+- **Punk 自定义协议（source-available，非标准开源）**：`punk-cover`、`punk-avatar`、`punk-ip-video-cover` 受 Punk Skill Personal Use License 约束——个人非商用免费，**商用需书面授权并付费**。三份技能目录内均有 `LICENSE` 说明；完整条款（个人使用许可、商用授权流程、第三方声明）见 `01-cover/punk-ip-video-cover/` 下的 `LICENSE`、`LICENSE-PERSONAL.md`、`COMMERCIAL-LICENSE.md`、`THIRD_PARTY_NOTICES.md`。
 - **第三方依赖**：`baimo-skill` 内嵌的 three.js 及其控件遵循其原始许可，见 `04-toolkit/baimo-skill/templates/threejs-director/vendor/LICENSE-three.txt`。
 
 ## 使用方式
