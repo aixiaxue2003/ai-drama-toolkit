@@ -12,7 +12,8 @@
 ## 安装
 
 ```bash
-git clone https://github.com/jeszhou/hand-drawn-cover ~/.claude/skills/hand-drawn-cover
+git clone https://github.com/aixiaxue2003/ai-drama-toolkit.git
+cp -r ai-drama-toolkit/01-cover/hand-drawn-cover ~/.claude/skills/
 ```
 
 然后对 AI 说「做封面」「手绘风封面」即可触发。详细流程见 [SKILL.md](SKILL.md)。

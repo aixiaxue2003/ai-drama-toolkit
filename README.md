@@ -1,5 +1,7 @@
 # ai-drama-toolkit · AIGC 短剧创作技能集
 
+![License: mixed](https://img.shields.io/badge/license-mixed-blue)
+
 一套面向 AI 短剧 / 短片创作的自建 Skill 集合，覆盖**封面出图 → 剧本 → 分镜 → 表演动作 → 配音 → 成片反推**的完整流水线。各技能为独立提示词与方法论包，可单独取用，也可按流水线串联。
 
 > 适用：Vidu / Seedance / Kling / MJ 等视频与图像生成模型的提示词撰写、分镜组织、封面设计与内容复盘。
@@ -53,7 +55,8 @@
 
 本仓库为**混合协议**，各子技能以其自带 LICENSE 为准：
 
-- **MIT**：`cheat-on-content` 及其余无独立协议的自建技能，按根目录 `LICENSE`（MIT）发布。
+- **个人非商用免费 / 商用付费**：无独立协议的自建技能按根目录 `LICENSE`（PolyForm Noncommercial 1.0.0）发布；个人研究、学习、爱好、非营利用途免费，商用需另行付费授权，见 [COMMERCIAL-LICENSE.md](COMMERCIAL-LICENSE.md)。
+- **MIT**：`cheat-on-content` 自带 LICENSE，仍按 MIT 发布，不受根目录协议影响。
 - **Punk 自定义协议（source-available，非标准开源）**：`punk-cover`、`punk-avatar`、`punk-ip-video-cover` 受 Punk Skill Personal Use License 约束——个人非商用免费，**商用需书面授权并付费**。三份技能目录内均有 `LICENSE` 说明；完整条款（个人使用许可、商用授权流程、第三方声明）见 `01-cover/punk-ip-video-cover/` 下的 `LICENSE`、`LICENSE-PERSONAL.md`、`COMMERCIAL-LICENSE.md`、`THIRD_PARTY_NOTICES.md`。
 - **第三方依赖**：`baimo-skill` 内嵌的 three.js 及其控件遵循其原始许可，见 `04-toolkit/baimo-skill/templates/threejs-director/vendor/LICENSE-three.txt`。
 
